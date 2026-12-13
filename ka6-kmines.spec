@@ -1,18 +1,18 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.3
+%define		kdeappsver	26.12.0
 %define		kframever	5.94.0
 %define		qtver		5.15.2
 %define		kaname		kmines
 Summary:	kmines
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Applications/Games
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	0a14fb5df8968b0e1cfbe4e42692448e
+# Source0-md5:	12976eb6bc83e1d5d337cbb8d219d708
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6Gui-devel >= 5.11.1
@@ -89,6 +89,7 @@ rm -rf $RPM_BUILD_ROOT
 %defattr(644,root,root,755)
 %attr(755,root,root) %{_bindir}/kmines
 %{_desktopdir}/org.kde.kmines.desktop
+%{_datadir}/config.kcfg/kmines.kcfg
 %{_iconsdir}/hicolor/*x*/apps/kmines.png
 %{_datadir}/kmines
 %{_datadir}/metainfo/org.kde.kmines.appdata.xml
